@@ -1,0 +1,17 @@
+{
+  "name": "tagojs",
+  "version": "1.0.1",
+  "description": "A human-friendly time difference library for JavaScript (like Twitter/WhatsApp timestamps).",
+  "main": "index.js",
+  "keywords": [
+    "time",
+    "date",
+    "difference",
+    "humanize",
+    "ago",
+    "timestamp",
+    "format"
+  ],
+  "author": "Jithin",
+  "license": "MIT"
+}
